@@ -1561,8 +1561,9 @@ lb.addEventListener('click', closeLightbox);
    The name tab starts blank; once a real address is in it, the tab
    takes a player colour the way a DS assigns one when you join.
    ===================================================================== */
-const MAIL_TO       = 'michaelhdodds1@gmail.com';
-const MAIL_ENDPOINT = 'https://formsubmit.co/ajax/' + MAIL_TO;
+const MAIL_TO       = 'michaelhdodds1@gmail.com';   // shown only if a send fails
+// hashed endpoint, so the address above is the only copy and bots get nothing useful
+const MAIL_ENDPOINT = 'https://formsubmit.co/ajax/f69c03b012126d4e49321360a05cd85d';
 
 const TABS = [
   { bg:'#e8daf8', ink:'#6a3a9e' },   // purple
