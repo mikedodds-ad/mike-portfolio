@@ -37,11 +37,9 @@ body{
   -webkit-font-smoothing:none;
 }
 #device{
-  position:relative;width:100%;height:100%;max-width:1048px;max-height:100%;
+  position:relative;width:100%;height:100%;
   display:flex;background:var(--sidebg);overflow:hidden;
-  box-shadow:0 0 0 1px #000,0 18px 60px rgba(0,0,0,.6);
 }
-@media(min-width:1080px) and (min-height:800px){ #device{max-height:746px;border-radius:6px} }
 #stage{position:relative;flex:1;min-width:0;overflow:hidden;background:#dfe6ea}
 
 .screen{position:absolute;inset:0;display:flex;flex-direction:column;will-change:transform;background:#dfe6ea}
@@ -239,7 +237,7 @@ body{
 
 /* ---------- boot + welcome ---------- */
 #boot{background:#fff;align-items:center;justify-content:center;display:flex}
-#bootwrap{width:min(46%,330px)}
+#bootwrap{width:min(26%,190px)}
 #bootwrap svg{width:100%;height:auto;display:block;overflow:visible}
 .nib{fill:#111}
 #welcome{
