@@ -36,9 +36,7 @@ html,body{height:100%;margin:0;overflow:hidden;overscroll-behavior:none}
 body{font-family:var(--pico);background:#20262b;color:var(--text);display:flex;align-items:center;justify-content:center;
   padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
 button{font:inherit;color:inherit}
-#device{position:relative;width:100%;height:100%;max-width:1048px;max-height:100%;display:flex;background:var(--sidebg);
-  overflow:hidden;box-shadow:0 0 0 1px #000,0 18px 60px rgba(0,0,0,.6)}
-@media(min-width:1080px) and (min-height:800px){ #device{max-height:746px;border-radius:6px} }
+#device{position:relative;width:100%;height:100%;display:flex;background:var(--sidebg);overflow:hidden}
 #stage{position:relative;flex:1;min-width:0;overflow:hidden;background:#fff}
 
 .screen{position:absolute;inset:0;display:flex;flex-direction:column;will-change:transform;background:#fff}
@@ -267,6 +265,7 @@ button.it:focus-visible{outline:2px dashed #26268f;outline-offset:6px}
 /* toast */
 #toast{position:absolute;left:50%;top:14px;transform:translate(-50%,-140%);z-index:70;background:#000;color:#e8f04a;
   font:14px var(--pico);padding:8px 14px;border:2px solid #c3c3c3;transition:transform .25s}
+#toast:not(.on){visibility:hidden;transition:transform .25s,visibility 0s .25s}
 #toast.on{transform:translate(-50%,0)}
 
 /* ================= TOOLBAR ================= */
